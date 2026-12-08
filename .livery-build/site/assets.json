@@ -1,0 +1,15 @@
+{
+ "site": "https://demo.codeandchill.store/norda/",
+ "pages": [
+  "/"
+ ],
+ "files": [
+  {
+   "url": "https://demo.codeandchill.store/",
+   "type": "text/html",
+   "bytes": 273,
+   "copy": ".livery-build/site/index.html"
+  }
+ ],
+ "failed": []
+}

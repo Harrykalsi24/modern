@@ -1,0 +1,576 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import "../styles/tokens.css";
+@source not "../.livery-build";
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/font-1.woff2") format("woff2");
+  unicode-range:
+    U+0102-0103, U+0110-0111, U+0128-0129, U+0168-0169, U+01A0-01A1, U+01AF-01B0, U+0300-0301, U+0303-0304, U+0308-0309,
+    U+0323, U+0329, U+1EA0-1EF9, U+20AB;
+}
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/font-2.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Anton";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/font-3.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/font-4.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/font-5.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/font-6.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "DM Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/font-7.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-8.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 400;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-9.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-8.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-9.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-8.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F,
+    U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Instrument Sans";
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("/fonts/font-9.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC,
+    U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* Base element styles. */
+@layer base {
+  *,
+  :before,
+  :after {
+    box-sizing: border-box;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
+  }
+  body {
+    background: var(--c-bg);
+    color: var(--c-ink);
+    font: 400 var(--fs-md)/1.55 var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    margin: 0;
+    overflow-x: clip;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+  button,
+  input {
+    font: inherit;
+    color: inherit;
+  }
+  button {
+    cursor: pointer;
+    background: 0 0;
+    border: 0;
+    padding: 0;
+  }
+  h1,
+  h2,
+  h3,
+  p,
+  ul,
+  ol,
+  figure,
+  blockquote {
+    margin: 0;
+    padding: 0;
+  }
+  ul,
+  ol {
+    list-style: none;
+  }
+  h2 {
+    font: 400 var(--fs-xl)/1 var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.005em;
+  }
+  [data-ph] {
+    opacity: 0;
+    transition: opacity 0.6s var(--ease-out);
+  }
+  svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6px;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+}
+
+/* Styles that can't be utilities: classes the page's scripts toggle, selectors that
+   depend on another element's state, url() values. Unlayered, so they still win
+   over utilities the way they did over the original rules. */
+[data-lines] .line {
+  padding-bottom: 0.04em;
+  display: block;
+  overflow: clip;
+}
+.has-img > [data-ph],
+[data-ph].is-loaded {
+  opacity: 1;
+}
+.ph.has-img,
+.hero__slot.has-img {
+  background: 0 0;
+}
+.ph.has-img:after {
+  content: none;
+}
+.nav.is-solid {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 1px 0 var(--c-line);
+  background: #eeeae3db;
+}
+.nav.is-solid .logo,
+.nav.is-solid .nav__links a.is-here,
+.nav.is-solid .nav__links a:hover {
+  color: var(--c-ink);
+}
+.nav.is-solid .nav__links a {
+  color: var(--c-muted);
+}
+.nav.is-open .nav__burger i:first-child {
+  transform: translateY(3.5px) rotate(45deg);
+}
+.nav.is-open .nav__burger i:last-child {
+  transform: translateY(-3.5px) rotate(-45deg);
+}
+[data-cart].has-items .cart__n {
+  transform: scale(1);
+}
+.fly {
+  z-index: 150;
+  pointer-events: none;
+  object-fit: contain;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+.product.is-in .product__media img {
+  transition: transform 0.8s var(--ease-out), opacity 0.6s var(--ease-out);
+}
+.cats__h {
+  font-size: clamp(1.6rem, 1rem + 2vw, 2.6rem);
+}
+.btn:hover .btn__arrow {
+  transform: translate(3px);
+}
+.nav__links a.is-here {
+  color: var(--c-cream);
+}
+.nav__links a.is-here:after {
+  transform-origin: 0;
+  transform: scaleX(1);
+}
+.hero__slot.is-on {
+  opacity: 1;
+  visibility: visible;
+}
+.rail__item.is-on:before {
+  opacity: 1;
+  transform: scale(1);
+}
+.rail__item:hover .ph {
+  transform: translate(-4px) scale(1.06);
+}
+.product:hover .product__media img {
+  transform: scale(1.07) rotate(-2deg);
+}
+html:not(.coarse) .product__add {
+  opacity: 0;
+  transition:
+    opacity 0.3s,
+    transform 0.45s var(--ease-out),
+    background-color 0.3s;
+  transform: scale(0.6);
+}
+html:not(.coarse) .product:hover .product__add,
+html:not(.coarse) .product__add:focus-visible {
+  opacity: 1;
+  transform: scale(1);
+}
+html:not(.coarse) .product:hover .product__add:hover {
+  transform: scale(1.1);
+}
+.cat:hover img {
+  transform: translateY(-6px) scale(1.08);
+}
+.lcard:hover .lcard__media img {
+  transform: scale(1.06);
+}
+@media (width<=1080px) {
+  .search {
+    display: none;
+  }
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (width>=821px) and (width<=1100px) {
+  .hero__stage {
+    left: 44%;
+  }
+  .hero__sub {
+    max-width: 28ch;
+  }
+}
+@media (width<=820px) {
+  :root {
+    --nav-h: 62px;
+  }
+  .nav__links {
+    top: calc(var(--nav-h) - 4px);
+    background: var(--c-paper);
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      opacity 0.3s,
+      transform 0.4s var(--ease-out),
+      visibility 0s 0.4s;
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 18px;
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px -20px #1e231e66;
+  }
+  .nav__links a,
+  .nav.is-solid .nav__links a {
+    color: var(--c-ink);
+    border-bottom: 1px solid var(--c-line);
+    padding: 14px 0;
+  }
+  .nav__links a:last-child {
+    border-bottom: 0;
+  }
+  .nav__links a:after {
+    display: none;
+  }
+  .nav__burger {
+    color: var(--c-cream);
+    display: block;
+  }
+  .nav .icon {
+    color: var(--c-cream);
+  }
+  .nav.is-solid .nav__burger,
+  .nav.is-solid .icon,
+  .nav.is-open .nav__burger,
+  .nav.is-open .icon {
+    color: var(--c-ink);
+  }
+  .nav.is-open {
+    background: var(--c-bg);
+  }
+  .nav.is-open .logo {
+    color: var(--c-ink);
+  }
+  .nav.is-open .nav__links {
+    opacity: 1;
+    visibility: visible;
+    transition-delay: 0s;
+    transform: none;
+  }
+  .nav__tools [aria-label="Saved\ items"] {
+    display: none;
+  }
+  .hero {
+    flex-direction: column;
+    height: auto;
+    min-height: 100svh;
+    display: flex;
+  }
+  .hero__panel {
+    width: 100%;
+    bottom: 112px;
+  }
+  .hero__copy {
+    max-width: none;
+    padding: calc(var(--nav-h) + 28px) var(--gutter) 0;
+    align-self: stretch;
+  }
+  .hero__title {
+    font-size: clamp(3.6rem, 19vw, 6rem);
+  }
+  .proof {
+    margin-top: 26px;
+  }
+  .hero__stage {
+    padding: 6px var(--gutter) 0;
+    flex: 1;
+    min-height: 240px;
+    position: relative;
+    inset: auto;
+  }
+  .hero__fly {
+    width: min(74vw, 40svh, 420px);
+  }
+  .hero__tag {
+    right: var(--gutter);
+    max-width: none;
+    color: var(--c-cream);
+    bottom: 4%;
+  }
+  .rail {
+    padding: 22px var(--gutter) 24px;
+    flex-direction: row;
+    justify-content: center;
+    align-self: stretch;
+    gap: 10px;
+    height: 112px;
+  }
+  .rail__item {
+    width: min(58px, calc((100vw - 2 * var(--gutter) - 40px) / 5));
+  }
+  .rail__item:hover .ph {
+    transform: none;
+  }
+  .head {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .cats__viewport {
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    overflow-x: auto;
+  }
+  .cats__viewport::-webkit-scrollbar {
+    display: none;
+  }
+  .cat {
+    scroll-snap-align: start;
+  }
+  .loved {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .immerse {
+    height: 70svh;
+    min-height: 360px;
+  }
+  .why,
+  .quotes,
+  .cta__card {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .cta__card .btn {
+    justify-self: start;
+  }
+  .footer__top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .footer__links {
+    text-align: left;
+    grid-template-columns: repeat(2, auto);
+    justify-content: start;
+    gap: 10px 28px;
+  }
+  .footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .footer__social {
+    gap: 18px;
+    display: flex;
+  }
+  .footer__legal {
+    flex-direction: column;
+  }
+}
+@media (width<=560px) {
+  .loved {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lcard__mask {
+    aspect-ratio: 5/4;
+  }
+}
+@media (width<=420px) {
+  .products {
+    gap: 10px;
+  }
+  .product h3 {
+    font-size: 0.92rem;
+  }
+}
+@media (pointer: coarse) {
+  .icon,
+  .nav__burger,
+  .product__add {
+    width: 44px;
+    height: 44px;
+  }
+  .nav__burger i:first-child {
+    top: 18px;
+  }
+  .nav__burger i:last-child {
+    top: 25px;
+  }
+  .btn,
+  .btn--sm {
+    height: 44px;
+  }
+  .logo,
+  .nav__links a {
+    align-items: center;
+    min-height: 44px;
+    display: inline-flex;
+  }
+  .nav__links a {
+    margin-inline: -6px;
+    padding-inline: 6px;
+  }
+  .nav__links a:after {
+    bottom: 9px;
+    left: 6px;
+    right: 6px;
+  }
+  .footer__mail {
+    margin-block: -10px;
+    padding-block: 10px;
+  }
+  .footer__mail:after {
+    bottom: 4px;
+  }
+  .footer__links,
+  .footer__social {
+    gap: 0 28px;
+  }
+  .footer__links a,
+  .footer__social a,
+  .footer__legal a {
+    align-items: center;
+    min-height: 44px;
+    display: inline-flex;
+  }
+  .footer__links a,
+  .footer__social a {
+    justify-self: end;
+    min-width: 44px;
+  }
+  .search input {
+    font-size: 16px;
+  }
+}
+@media (pointer: coarse) and (width<=820px) {
+  .footer__links a {
+    justify-self: start;
+  }
+}

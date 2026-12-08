@@ -1,0 +1,43 @@
+:root {
+  --c-bg: #eeeae3;
+  --c-bg-2: #e5e0d7;
+  --c-paper: #f8f6f1;
+  --c-panel: #2e3a2f;
+  --c-panel-2: #3b4a3c;
+  --c-ink: #1e231e;
+  --c-muted: #666b62;
+  --c-line: #1e231e1f;
+  --c-line-2: #1e231e38;
+  --c-cream: #f3efe6;
+  --c-cream-2: #f3efe6b8;
+  --c-clay: #b8643e;
+
+  --font-display: "Anton", "Arial Narrow", sans-serif;
+  --font-body: "Instrument Sans", system-ui, sans-serif;
+  --font-mono: "DM Mono", ui-monospace, monospace;
+
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.1vw, 0.8rem);
+  --fs-sm: clamp(0.8rem, 0.76rem + 0.2vw, 0.9rem);
+  --fs-md: clamp(0.94rem, 0.9rem + 0.22vw, 1.04rem);
+  --fs-lg: clamp(1.15rem, 1rem + 0.6vw, 1.5rem);
+  --fs-xl: clamp(2rem, 1.3rem + 2.6vw, 3.6rem);
+  --fs-hero: clamp(3.6rem, 1.2rem + 6.8vw, 8.6rem);
+  --fs-huge: clamp(6rem, 1rem + 24vw, 26rem);
+
+  --gutter: clamp(16px, 4vw, 56px);
+  --max: 1360px;
+  --nav-h: 72px;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@theme {
+  --color-bg: var(--c-bg);
+  --color-bg-alt: var(--c-bg-2);
+  --color-paper: var(--c-paper);
+  --color-panel: var(--c-panel);
+  --color-panel-hover: var(--c-panel-2);
+  --color-ink: var(--c-ink);
+  --color-muted: var(--c-muted);
+  --color-cream: var(--c-cream);
+  --color-clay: var(--c-clay);
+}

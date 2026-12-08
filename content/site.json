@@ -1,0 +1,181 @@
+{
+  "meta": {
+    "title": "NORDA — Quiet comfort for slow homes",
+    "description": "Honest materials, soft shapes and pieces made to be lived in. Nordic furniture, lighting and textiles, delivered in days."
+  },
+  "brand": {
+    "name": "NORDA",
+    "email": "hello@norda.home",
+    "phone": "+47 22 18 40 90",
+    "copyright": "© 2026 NORDA Home. All names and copy are original."
+  },
+  "nav": [
+    { "label": "Home", "href": "#top" },
+    { "label": "Shop", "href": "#arrivals" },
+    { "label": "Best sellers", "href": "#loved" },
+    { "label": "About us", "href": "#why" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "titleLines": ["Quiet", "Comfort"],
+    "subtitle": "Honest materials, soft shapes and pieces made to be lived in — delivered to your door in days, not months.",
+    "ctaLabel": "Shop now",
+    "ctaHref": "#arrivals",
+    "proofCount": 40,
+    "proofSuffix": "K+",
+    "proofLabel": "Happy homes",
+    "avatars": [
+      "/top/avatar-1.jpg",
+      "/top/avatar-2.jpg",
+      "/top/avatar-3.jpg"
+    ],
+    "items": [
+      {
+        "label": "Chair",
+        "name": "Halden Lounge Chair",
+        "price": "$1,290",
+        "image": "/top/hero-chair.webp",
+        "alt": "Halden lounge chair in cream bouclé on oak legs"
+      },
+      {
+        "label": "Lamp",
+        "name": "Orla Table Lamp",
+        "price": "$240",
+        "image": "/top/lamp.webp",
+        "alt": "Orla table lamp with a pleated linen shade"
+      },
+      {
+        "label": "Vase",
+        "name": "Sten Stoneware Vase",
+        "price": "$68",
+        "image": "/top/vase.webp",
+        "alt": "Sten stoneware vase in speckled sand glaze"
+      },
+      {
+        "label": "Throw",
+        "name": "Klara Wool Throw",
+        "price": "$145",
+        "image": "/top/throw.webp",
+        "alt": "Klara folded merino wool throw in moss"
+      },
+      {
+        "label": "Table",
+        "name": "Lykke Side Table",
+        "price": "$390",
+        "image": "/top/table.webp",
+        "alt": "Lykke turned-oak side table"
+      }
+    ]
+  },
+  "ticker": [
+    "Free delivery over $150",
+    "100-night home trial",
+    "Made in small batches",
+    "FSC-certified wood",
+    "Ten-year frame warranty"
+  ],
+  "arrivals": [
+    {
+      "name": "Soren Oak Stool",
+      "price": "$190",
+      "stock": "14 left in stock",
+      "image": "/arrivals/stool.webp",
+      "alt": "Soren turned solid oak stool"
+    },
+    {
+      "name": "Maren Glass Pendant",
+      "price": "$280",
+      "stock": "9 left in stock",
+      "image": "/arrivals/pendant.webp",
+      "alt": "Maren frosted milk-glass pendant lamp"
+    },
+    {
+      "name": "Hilde Linen Cushion",
+      "price": "$58",
+      "wasPrice": "$72",
+      "stock": "30 left in stock",
+      "image": "/arrivals/cushion.webp",
+      "alt": "Hilde heavy-wash linen cushion in olive"
+    },
+    {
+      "name": "Tove Ceramic Bowl",
+      "price": "$44",
+      "stock": "21 left in stock",
+      "image": "/arrivals/bowl.webp",
+      "alt": "Tove matte terracotta stoneware bowl"
+    }
+  ],
+  "categories": [
+    { "label": "Seating", "image": "/top/hero-chair.webp" },
+    { "label": "Lighting", "image": "/top/lamp.webp" },
+    { "label": "Tables", "image": "/top/table.webp" },
+    { "label": "Textiles", "image": "/top/throw.webp" },
+    { "label": "Ceramics", "image": "/top/vase.webp" },
+    { "label": "Cushions", "image": "/arrivals/cushion.webp" },
+    { "label": "Stools", "image": "/arrivals/stool.webp" },
+    { "label": "Pendants", "image": "/arrivals/pendant.webp" },
+    { "label": "Tableware", "image": "/arrivals/bowl.webp" }
+  ],
+  "loved": [
+    {
+      "badge": "Best seller",
+      "caption": "Halden Lounge Chair — $1,290",
+      "image": "/loved/best-chair.jpg",
+      "alt": "Halden lounge chair by a sunlit window"
+    },
+    {
+      "badge": "Warm glow",
+      "caption": "Orla Table Lamp — $240",
+      "image": "/loved/best-lamp.jpg",
+      "alt": "Orla table lamp lit on a bedside table"
+    },
+    {
+      "badge": "Soft touch",
+      "caption": "Klara Wool Throw — $145",
+      "image": "/loved/best-throw.jpg",
+      "alt": "Klara wool throw draped over a sofa arm"
+    }
+  ],
+  "immerse": {
+    "image": "/made-to-be-lived-in/interior.jpg",
+    "alt": "Calm Nordic living room with cream sofa, oak coffee table and pendant light",
+    "words": ["Made", "to be", "lived in"]
+  },
+  "why": {
+    "images": [
+      {
+        "src": "/why/feature-room.jpg",
+        "alt": "Nordic dining corner in morning sun"
+      },
+      {
+        "src": "/why/feature-detail.jpg",
+        "alt": "Close-up of stoneware and linen book on oak table"
+      }
+    ]
+  },
+  "cta": {
+    "headingLines": ["Own less, choose better,", "love it longer"],
+    "body": "Not sure what fits your room? Send us a photo and a stylist will reply with three pieces that belong there — free, within a day.",
+    "buttonLabel": "Contact us",
+    "buttonHref": "#contact",
+    "image": "/cta/cta.jpg",
+    "alt": "Two friends reviewing linen swatches at a timber table"
+  },
+  "footer": {
+    "image": "/why/feature-detail.jpg",
+    "alt": "Vase and linen book on an oak table",
+    "links": [
+      { "label": "Home", "href": "#top" },
+      { "label": "New arrivals", "href": "#arrivals" },
+      { "label": "Categories", "href": "#categories" },
+      { "label": "Best sellers", "href": "#loved" },
+      { "label": "About us", "href": "#why" },
+      { "label": "Contact us", "href": "#contact" }
+    ],
+    "social": [
+      { "label": "Instagram", "href": "#contact" },
+      { "label": "Pinterest", "href": "#contact" },
+      { "label": "LinkedIn", "href": "#contact" }
+    ]
+  }
+}
