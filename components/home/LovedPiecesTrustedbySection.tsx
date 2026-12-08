@@ -12,8 +12,8 @@ export default function LovedPiecesTrustedbySection() {
     >
       <ReviewsReveal />
       <h2 className="reviews__h text-center mb-[clamp(30px,4vw,54px)]" id="rev-h" data-lines="">
-        <span className="line">Loved pieces, trusted</span>
-        <span className="line">by happy homes</span>
+        <span className="line">Top-rated gear, trusted</span>
+        <span className="line">by Punjab homes</span>
       </h2>
       <ul className="quotes gap-[clamp(12px,1.6vw,22px)] [perspective:1000px] grid-cols-[repeat(3,minmax(0,1fr))] grid">
         {quotes.map((item, i) => (

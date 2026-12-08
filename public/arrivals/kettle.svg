@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" fill="none">
+  <defs>
+    <radialGradient id="kt-sh" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#141812" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#141812" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kt-body" x1="250" y1="250" x2="520" y2="590" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#475648"/>
+      <stop offset="50%" stop-color="#2e3a2f"/>
+      <stop offset="100%" stop-color="#1e261f"/>
+    </linearGradient>
+    <linearGradient id="kt-base" x1="240" y1="590" x2="540" y2="635" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2b302b"/>
+      <stop offset="100%" stop-color="#161916"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="400" cy="645" rx="195" ry="28" fill="url(#kt-sh)"/>
+  <!-- Power base -->
+  <path d="M242 595 L542 595 L548 624 C548 640 236 640 236 624 Z" fill="url(#kt-base)"/>
+  <ellipse cx="392" cy="595" rx="150" ry="18" fill="#3a403a"/>
+  <circle cx="486" cy="612" r="6" fill="#b8643e"/>
+  <!-- Gooseneck spout -->
+  <path d="M276 535 C225 510 198 440 196 356 C195 312 180 282 156 266 L174 252 C206 272 222 308 224 360 C226 430 248 486 284 504 Z" fill="url(#kt-body)"/>
+  <!-- Kettle body -->
+  <path d="M286 286 L496 286 L514 584 C514 600 268 600 268 584 Z" fill="url(#kt-body)"/>
+  <!-- Subtle highlight on kettle -->
+  <path d="M312 296 L338 296 L328 584 L300 584 Z" fill="#ffffff" fill-opacity="0.06"/>
+  <!-- Lid & wooden knob -->
+  <ellipse cx="391" cy="286" rx="105" ry="18" fill="#232c24"/>
+  <ellipse cx="391" cy="278" rx="92" ry="14" fill="#3b4a3c"/>
+  <rect x="373" y="242" width="36" height="32" rx="8" fill="#b8643e"/>
+  <!-- Ergonomic handle -->
+  <path d="M498 312 C568 312 592 365 592 435 C592 505 568 548 510 548 L510 520 C548 520 562 488 562 435 C562 380 548 340 498 340 Z" fill="#1e231e"/>
+</svg>

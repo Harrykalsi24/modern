@@ -1,13 +1,15 @@
 {
   "meta": {
-    "title": "NORDA — Quiet comfort for slow homes",
-    "description": "Honest materials, soft shapes and pieces made to be lived in. Nordic furniture, lighting and textiles, delivered in days."
+    "title": "Modern Electronics — Smart living in Mukerian, Punjab",
+    "description": "Genuine TVs, inverter ACs, kitchen appliances, and home audio in Mukerian, Punjab. Same-day local delivery, 0% EMI, and expert installation."
   },
   "brand": {
-    "name": "NORDA",
-    "email": "hello@norda.home",
-    "phone": "+47 22 18 40 90",
-    "copyright": "© 2026 NORDA Home. All names and copy are original."
+    "name": "Modern Electronics",
+    "shortName": "MODERN",
+    "email": "hello@modernelectronics.in",
+    "phone": "+91 1883 244 510",
+    "address": "GT Road, Mukerian, Punjab 144211",
+    "copyright": "© 2026 Modern Electronics, Mukerian, Punjab."
   },
   "nav": [
     { "label": "Home", "href": "#top" },
@@ -17,13 +19,13 @@
     { "label": "Contact", "href": "#contact" }
   ],
   "hero": {
-    "titleLines": ["Quiet", "Comfort"],
-    "subtitle": "Honest materials, soft shapes and pieces made to be lived in — delivered to your door in days, not months.",
+    "titleLines": ["Smart", "Living"],
+    "subtitle": "Genuine TVs, inverter ACs, and smart appliances from trusted brands — delivered and installed across Mukerian in hours.",
     "ctaLabel": "Shop now",
     "ctaHref": "#arrivals",
-    "proofCount": 40,
+    "proofCount": 15,
     "proofSuffix": "K+",
-    "proofLabel": "Happy homes",
+    "proofLabel": "Punjab homes",
     "avatars": [
       "/top/avatar-1.jpg",
       "/top/avatar-2.jpg",
@@ -31,139 +33,152 @@
     ],
     "items": [
       {
-        "label": "Chair",
-        "name": "Halden Lounge Chair",
-        "price": "$1,290",
-        "image": "/top/hero-chair.webp",
-        "alt": "Halden lounge chair in cream bouclé on oak legs"
+        "label": "TV",
+        "name": "Bravia 55\" 4K OLED",
+        "price": "₹89,990",
+        "image": "/top/hero-tv.png",
+        "alt": "55-inch 4K OLED smart television on a brushed aluminum stand"
       },
       {
-        "label": "Lamp",
-        "name": "Orla Table Lamp",
-        "price": "$240",
-        "image": "/top/lamp.webp",
-        "alt": "Orla table lamp with a pleated linen shade"
+        "label": "AC",
+        "name": "1.5T Dual Inverter AC",
+        "price": "₹38,490",
+        "image": "/top/hero-ac.png",
+        "alt": "Matte-white 1.5 ton 5-star inverter split air conditioner"
       },
       {
-        "label": "Vase",
-        "name": "Sten Stoneware Vase",
-        "price": "$68",
-        "image": "/top/vase.webp",
-        "alt": "Sten stoneware vase in speckled sand glaze"
+        "label": "Washer",
+        "name": "8kg Front-Load Washer",
+        "price": "₹34,990",
+        "image": "/top/hero-washer.png",
+        "alt": "Brushed-graphite 8kg AI front-load washing machine"
       },
       {
-        "label": "Throw",
-        "name": "Klara Wool Throw",
-        "price": "$145",
-        "image": "/top/throw.webp",
-        "alt": "Klara folded merino wool throw in moss"
+        "label": "Fridge",
+        "name": "340L Convertible Fridge",
+        "price": "₹42,490",
+        "image": "/top/hero-fridge.png",
+        "alt": "Matte-silver 340L double-door smart refrigerator"
       },
       {
-        "label": "Table",
-        "name": "Lykke Side Table",
-        "price": "$390",
-        "image": "/top/table.webp",
-        "alt": "Lykke turned-oak side table"
+        "label": "Audio",
+        "name": "Atmos Soundbar 5.1",
+        "price": "₹24,990",
+        "image": "/top/hero-soundbar.png",
+        "alt": "Matte-charcoal Dolby Atmos soundbar with wireless subwoofer"
       }
     ]
   },
   "ticker": [
-    "Free delivery over $150",
-    "100-night home trial",
-    "Made in small batches",
-    "FSC-certified wood",
-    "Ten-year frame warranty"
+    "Same-day Mukerian delivery",
+    "Authorized brand warranty",
+    "0% EMI available",
+    "Free installation",
+    "100% genuine GST billing"
   ],
   "arrivals": [
     {
-      "name": "Soren Oak Stool",
-      "price": "$190",
-      "stock": "14 left in stock",
-      "image": "/arrivals/stool.webp",
-      "alt": "Soren turned solid oak stool"
+      "name": "28L Convection Oven",
+      "price": "₹12,490",
+      "wasPrice": "₹15,990",
+      "stock": "8 left in stock",
+      "image": "/arrivals/microwave.svg",
+      "alt": "Matte-black 28L convection microwave oven"
     },
     {
-      "name": "Maren Glass Pendant",
-      "price": "$280",
-      "stock": "9 left in stock",
-      "image": "/arrivals/pendant.webp",
-      "alt": "Maren frosted milk-glass pendant lamp"
+      "name": "HEPA Air Purifier",
+      "price": "₹14,990",
+      "stock": "15 left in stock",
+      "image": "/arrivals/purifier.svg",
+      "alt": "Minimalist cylindrical warm-white HEPA air purifier"
     },
     {
-      "name": "Hilde Linen Cushion",
-      "price": "$58",
-      "wasPrice": "$72",
+      "name": "Smart Electric Kettle",
+      "price": "₹3,490",
+      "wasPrice": "₹4,290",
       "stock": "30 left in stock",
-      "image": "/arrivals/cushion.webp",
-      "alt": "Hilde heavy-wash linen cushion in olive"
+      "image": "/arrivals/kettle.svg",
+      "alt": "Matte-olive electric gooseneck smart kettle"
     },
     {
-      "name": "Tove Ceramic Bowl",
-      "price": "$44",
+      "name": "Wi-Fi 6E Mesh Router",
+      "price": "₹8,990",
       "stock": "21 left in stock",
-      "image": "/arrivals/bowl.webp",
-      "alt": "Tove matte terracotta stoneware bowl"
+      "image": "/arrivals/router.svg",
+      "alt": "Matte-cream cylindrical Wi-Fi 6E mesh router"
     }
   ],
   "categories": [
-    { "label": "Seating", "image": "/top/hero-chair.webp" },
-    { "label": "Lighting", "image": "/top/lamp.webp" },
-    { "label": "Tables", "image": "/top/table.webp" },
-    { "label": "Textiles", "image": "/top/throw.webp" },
-    { "label": "Ceramics", "image": "/top/vase.webp" },
-    { "label": "Cushions", "image": "/arrivals/cushion.webp" },
-    { "label": "Stools", "image": "/arrivals/stool.webp" },
-    { "label": "Pendants", "image": "/arrivals/pendant.webp" },
-    { "label": "Tableware", "image": "/arrivals/bowl.webp" }
+    { "label": "TVs", "image": "/top/hero-tv.png" },
+    { "label": "Cooling", "image": "/top/hero-ac.png" },
+    { "label": "Laundry", "image": "/top/hero-washer.png" },
+    { "label": "Fridges", "image": "/top/hero-fridge.png" },
+    { "label": "Audio", "image": "/top/hero-soundbar.png" },
+    { "label": "Kitchen", "image": "/arrivals/microwave.svg" },
+    { "label": "Purifiers", "image": "/arrivals/purifier.svg" },
+    { "label": "Kettles", "image": "/arrivals/kettle.svg" },
+    { "label": "Networking", "image": "/arrivals/router.svg" }
   ],
   "loved": [
     {
       "badge": "Best seller",
-      "caption": "Halden Lounge Chair — $1,290",
-      "image": "/loved/best-chair.jpg",
-      "alt": "Halden lounge chair by a sunlit window"
+      "title": "Bravia 55\" 4K OLED",
+      "price": "₹89,990",
+      "wasPrice": "₹1,09,990",
+      "label": "4K OLED in a living room",
+      "image": "/loved/best-tv.jpg",
+      "alt": "55-inch 4K OLED TV mounted above an oak credenza in a sunlit living room"
     },
     {
-      "badge": "Warm glow",
-      "caption": "Orla Table Lamp — $240",
-      "image": "/loved/best-lamp.jpg",
-      "alt": "Orla table lamp lit on a bedside table"
+      "badge": "Top rated",
+      "title": "8kg Front-Load Washer",
+      "price": "₹34,990",
+      "wasPrice": "₹39,990",
+      "label": "Front-load washer in utility room",
+      "image": "/loved/best-washer.svg",
+      "alt": "Brushed-graphite front-load washing machine in a bright minimalist utility room"
     },
     {
-      "badge": "Soft touch",
-      "caption": "Klara Wool Throw — $145",
-      "image": "/loved/best-throw.jpg",
-      "alt": "Klara wool throw draped over a sofa arm"
+      "badge": "Staff pick",
+      "title": "Atmos Soundbar 5.1",
+      "price": "₹24,990",
+      "label": "Soundbar on an oak console",
+      "image": "/loved/best-soundbar.jpg",
+      "alt": "Matte-charcoal soundbar on an oak media console at dusk"
     }
   ],
   "immerse": {
-    "image": "/made-to-be-lived-in/interior.jpg",
-    "alt": "Calm Nordic living room with cream sofa, oak coffee table and pendant light",
-    "words": ["Made", "to be", "lived in"]
+    "image": "/made-to-be-lived-in/interior.svg",
+    "alt": "Modern living room with a wall-mounted smart TV, soft sofa and afternoon sunlight",
+    "words": ["Built", "to power", "daily life"]
   },
   "why": {
     "images": [
       {
         "src": "/why/feature-room.jpg",
-        "alt": "Nordic dining corner in morning sun"
+        "alt": "Inverter air conditioner in a sunlit room above an oak corner",
+        "label": "Inverter AC in morning light"
       },
       {
         "src": "/why/feature-detail.jpg",
-        "alt": "Close-up of stoneware and linen book on oak table"
+        "alt": "Smart home controller and brushed metal speaker on an oak desk",
+        "label": "Smart desk setup"
       }
     ]
   },
   "cta": {
-    "headingLines": ["Own less, choose better,", "love it longer"],
-    "body": "Not sure what fits your room? Send us a photo and a stylist will reply with three pieces that belong there — free, within a day.",
+    "headingLines": ["Upgrade smart, buy once,", "run longer"],
+    "body": "Not sure which capacity or model fits your home? Visit our GT Road showroom in Mukerian or send a message for instant expert advice.",
     "buttonLabel": "Contact us",
     "buttonHref": "#contact",
-    "image": "/cta/cta.jpg",
-    "alt": "Two friends reviewing linen swatches at a timber table"
+    "image": "/cta/cta.svg",
+    "alt": "Customers consulting with an electronics specialist at Modern Electronics Mukerian",
+    "label": "Showroom consultation"
   },
   "footer": {
     "image": "/why/feature-detail.jpg",
-    "alt": "Vase and linen book on an oak table",
+    "alt": "Smart home controller on an oak desk",
+    "label": "Modern Electronics desk",
     "links": [
       { "label": "Home", "href": "#top" },
       { "label": "New arrivals", "href": "#arrivals" },
@@ -174,8 +189,8 @@
     ],
     "social": [
       { "label": "Instagram", "href": "#contact" },
-      { "label": "Pinterest", "href": "#contact" },
-      { "label": "LinkedIn", "href": "#contact" }
+      { "label": "WhatsApp", "href": "#contact" },
+      { "label": "Directions", "href": "#contact" }
     ]
   }
 }

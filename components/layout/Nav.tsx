@@ -14,9 +14,9 @@ export default function Nav() {
       <a
         className="logo [font:400_1.7rem/1_var(--font-display)] tracking-[.02em] text-[color:var(--c-cream)] [transition:color_.4s]"
         href="#top"
-        aria-label="NORDA home"
+        aria-label="Modern Electronics home"
       >
-        NORDA
+        MODERN
       </a>
       <NavLinks />
       <div className="nav__tools gap-1.5 items-center ml-auto flex">
@@ -26,7 +26,7 @@ export default function Nav() {
           </span>
           <input
             type="search"
-            placeholder="Search pieces, rooms…"
+            placeholder="Search TVs, ACs, appliances…"
             className="[border:1px_solid_var(--c-line-2)] w-[clamp(150px,15vw,220px)] h-9 text-[length:var(--fs-xs)] [background:0_0] pt-0 pr-8.5 pb-0 pl-3 placeholder:text-[color:var(--c-muted)]"
           />
           <W4Icon />

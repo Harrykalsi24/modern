@@ -7,6 +7,7 @@ import WhySection from "@/components/home/WhySection";
 import LovedPiecesTrustedbySection from "@/components/home/LovedPiecesTrustedbySection";
 import CtaSection from "@/components/home/CtaSection";
 import TickerMarquee from "@/components/interactions/TickerMarquee";
+import siteContent from "@/content/site.json";
 
 export default function MainContentSection() {
   return (
@@ -18,36 +19,16 @@ export default function MainContentSection() {
         aria-hidden="true"
       >
         <div className="ticker__row [will-change:transform] items-center w-[max-content] flex">
-          <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
-            Free delivery over $150
-          </span>
-          <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
-            ✦
-          </i>
-          <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
-            100-night home trial
-          </span>
-          <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
-            ✦
-          </i>
-          <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
-            Made in small batches
-          </span>
-          <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
-            ✦
-          </i>
-          <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
-            FSC-certified wood
-          </span>
-          <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
-            ✦
-          </i>
-          <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
-            Ten-year frame warranty
-          </span>
-          <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
-            ✦
-          </i>
+          {siteContent.ticker.map((item) => (
+            <span key={item} className="contents">
+              <span className="py-0 px-5.5 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic">
+                {item}
+              </span>
+              <i className="p-0 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.12em] not-italic text-[color:var(--c-clay)]">
+                ✦
+              </i>
+            </span>
+          ))}
         </div>
       </div>
       <ArrivalsSection />

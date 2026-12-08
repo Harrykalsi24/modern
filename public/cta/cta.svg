@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1024" fill="none">
+  <defs>
+    <linearGradient id="cta-bg" x1="0" y1="0" x2="1536" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#d5cbba"/>
+      <stop offset="100%" stop-color="#9e917e"/>
+    </linearGradient>
+    <linearGradient id="cta-glow" x1="120" y1="80" x2="1280" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8f6f1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f8f6f1" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1536" height="1024" fill="url(#cta-bg)"/>
+  <path d="M0 0 L920 0 L1536 880 L1536 1024 L360 1024 L0 540 Z" fill="url(#cta-glow)"/>
+  <!-- Showroom display wall -->
+  <rect x="140" y="130" width="540" height="320" rx="10" fill="#1e231e"/>
+  <rect x="154" y="144" width="512" height="292" rx="4" fill="#2e3a2f"/>
+  <circle cx="410" cy="290" r="88" fill="#b8643e" fill-opacity="0.4"/>
+  <!-- Architectural showroom counter -->
+  <rect x="120" y="610" width="1296" height="414" rx="12" fill="#b49674"/>
+  <rect x="120" y="610" width="1296" height="28" fill="#cbb090"/>
+  <!-- Display appliances on counter -->
+  <rect x="960" y="420" width="210" height="190" rx="12" fill="#262b26"/>
+  <rect x="980" y="440" width="130" height="150" rx="6" fill="#141814"/>
+  <rect x="1220" y="340" width="110" height="270" rx="55" fill="#ede7dc"/>
+  <!-- Tablet & swatches on showroom table -->
+  <rect x="440" y="566" width="240" height="44" rx="8" fill="#1e231e"/>
+  <rect x="260" y="540" width="110" height="70" rx="10" fill="#2e3a2f"/>
+  <rect x="750" y="520" width="90" height="90" rx="12" fill="#b8643e"/>
+</svg>

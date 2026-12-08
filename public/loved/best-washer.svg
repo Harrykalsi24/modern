@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1280" fill="none">
+  <defs>
+    <linearGradient id="bw-wall" x1="0" y1="0" x2="1024" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e7e1d6"/>
+      <stop offset="100%" stop-color="#cfc6b6"/>
+    </linearGradient>
+    <linearGradient id="bw-sun" x1="0" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffaf0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fffaf0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bw-unit" x1="210" y1="360" x2="814" y2="1090" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#454b45"/>
+      <stop offset="100%" stop-color="#272c27"/>
+    </linearGradient>
+    <radialGradient id="bw-drum" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#2d332d"/>
+      <stop offset="65%" stop-color="#171b17"/>
+      <stop offset="100%" stop-color="#0f120f"/>
+    </radialGradient>
+  </defs>
+  <!-- Room background -->
+  <rect width="1024" height="1280" fill="url(#bw-wall)"/>
+  <!-- Sunlit floor -->
+  <path d="M0 1010 L1024 1010 L1024 1280 L0 1280 Z" fill="#bfb4a2"/>
+  <!-- Diagonal window sunlight -->
+  <path d="M0 0 L640 0 L1024 960 L1024 1280 L180 1280 L0 860 Z" fill="url(#bw-sun)"/>
+  <!-- Oak counter shelf above washer -->
+  <rect x="130" y="340" width="764" height="36" rx="4" fill="#b79b79"/>
+  <rect x="130" y="376" width="764" height="14" fill="#9a7f60"/>
+  <!-- Folded cream linen towels -->
+  <rect x="210" y="294" width="190" height="46" rx="10" fill="#f3efe6"/>
+  <rect x="220" y="254" width="170" height="42" rx="10" fill="#e5dfd3"/>
+  <!-- Terracotta ceramic bottle -->
+  <rect x="720" y="218" width="66" height="122" rx="18" fill="#b8643e"/>
+  <rect x="740" y="196" width="26" height="24" rx="6" fill="#2e3a2f"/>
+  <!-- Front-load washer chassis -->
+  <rect x="212" y="390" width="600" height="690" rx="16" fill="url(#bw-unit)"/>
+  <!-- Top control fascia -->
+  <rect x="212" y="390" width="600" height="118" rx="16" fill="#323832"/>
+  <rect x="212" y="492" width="600" height="16" fill="#222722"/>
+  <!-- Detergent drawer -->
+  <rect x="248" y="418" width="142" height="58" rx="6" fill="#3e453e"/>
+  <!-- Rotary dial -->
+  <circle cx="512" cy="447" r="28" fill="#1d211d" stroke="#7d8479" stroke-width="3"/>
+  <line x1="512" y1="425" x2="512" y2="438" stroke="#f3efe6" stroke-width="3" stroke-linecap="round"/>
+  <!-- Digital display -->
+  <rect x="618" y="426" width="148" height="42" rx="6" fill="#131713"/>
+  <text x="692" y="454" text-anchor="middle" font-family="monospace" font-size="22" fill="#f3efe6" letter-spacing="2">0:45</text>
+  <!-- Door ring & smoked glass -->
+  <circle cx="512" cy="770" r="196" fill="#181c18" stroke="#5b625b" stroke-width="8"/>
+  <circle cx="512" cy="770" r="158" fill="url(#bw-drum)"/>
+  <!-- Glass reflection -->
+  <path d="M405 660 C445 628 505 620 562 632 C495 668 438 730 412 812 C382 762 382 702 405 660 Z" fill="#ffffff" fill-opacity="0.06"/>
+</svg>

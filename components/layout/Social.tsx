@@ -11,13 +11,13 @@ export default function Social() {
         href="#contact"
         className="[font:400_1rem/1.1_var(--font-display)] uppercase tracking-[.03em] [transition:color_.25s,_transform_.4s_var(--ease-out)] hover:text-[color:var(--c-clay)] hover:[transform:translate(-4px)]"
       >
-        Pinterest
+        WhatsApp
       </a>
       <a
         href="#contact"
         className="[font:400_1rem/1.1_var(--font-display)] uppercase tracking-[.03em] [transition:color_.25s,_transform_.4s_var(--ease-out)] hover:text-[color:var(--c-clay)] hover:[transform:translate(-4px)]"
       >
-        LinkedIn
+        Directions
       </a>
     </nav>
   );
