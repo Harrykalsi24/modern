@@ -82,14 +82,14 @@
       "price": "₹12,490",
       "wasPrice": "₹15,990",
       "stock": "8 left in stock",
-      "image": "/arrivals/microwave.svg",
+      "image": "/arrivals/microwave.png",
       "alt": "Matte-black 28L convection microwave oven"
     },
     {
       "name": "HEPA Air Purifier",
       "price": "₹14,990",
       "stock": "15 left in stock",
-      "image": "/arrivals/purifier.svg",
+      "image": "/arrivals/purifier.png",
       "alt": "Minimalist cylindrical warm-white HEPA air purifier"
     },
     {
@@ -97,14 +97,14 @@
       "price": "₹3,490",
       "wasPrice": "₹4,290",
       "stock": "30 left in stock",
-      "image": "/arrivals/kettle.svg",
+      "image": "/arrivals/kettle.png",
       "alt": "Matte-olive electric gooseneck smart kettle"
     },
     {
       "name": "Wi-Fi 6E Mesh Router",
       "price": "₹8,990",
       "stock": "21 left in stock",
-      "image": "/arrivals/router.svg",
+      "image": "/arrivals/router.png",
       "alt": "Matte-cream cylindrical Wi-Fi 6E mesh router"
     }
   ],
@@ -114,10 +114,10 @@
     { "label": "Laundry", "image": "/top/hero-washer.png" },
     { "label": "Fridges", "image": "/top/hero-fridge.png" },
     { "label": "Audio", "image": "/top/hero-soundbar.png" },
-    { "label": "Kitchen", "image": "/arrivals/microwave.svg" },
-    { "label": "Purifiers", "image": "/arrivals/purifier.svg" },
-    { "label": "Kettles", "image": "/arrivals/kettle.svg" },
-    { "label": "Networking", "image": "/arrivals/router.svg" }
+    { "label": "Kitchen", "image": "/arrivals/microwave.png" },
+    { "label": "Purifiers", "image": "/arrivals/purifier.png" },
+    { "label": "Kettles", "image": "/arrivals/kettle.png" },
+    { "label": "Networking", "image": "/arrivals/router.png" }
   ],
   "loved": [
     {
