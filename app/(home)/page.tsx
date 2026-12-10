@@ -3,10 +3,20 @@ import MainContentSection from "@/components/home/MainContentSection";
 import ContactSection from "@/components/home/ContactSection";
 import DocumentClasses from "@/components/interactions/DocumentClasses";
 import PageRuntime from "@/components/interactions/PageRuntime";
+import { CatalogProvider } from "@/components/providers/CatalogProvider";
+import { fetchCatalogData } from "@/lib/supabase/catalog";
 
-export default function Home() {
+export const dynamic = "force-dynamic";
+
+export default async function Home() {
+  const { products, categories, error } = await fetchCatalogData();
+
   return (
-    <>
+    <CatalogProvider
+      initialProducts={products}
+      initialCategories={categories}
+      initialError={error}
+    >
       <DocumentClasses />
       <PageRuntime />
       <a
@@ -18,6 +28,6 @@ export default function Home() {
       <Nav />
       <MainContentSection />
       <ContactSection />
-    </>
+    </CatalogProvider>
   );
 }

@@ -3,32 +3,29 @@ import W4Icon from "@/components/icons/W4Icon";
 import W5Icon from "@/components/icons/W5Icon";
 import W5Icon2 from "@/components/icons/W5Icon2";
 import NavBehavior from "@/components/interactions/NavBehavior";
+import NavSearch from "@/components/layout/NavSearch";
 
-export default function Nav() {
+export default function Nav({ solid = false }: { solid?: boolean }) {
   return (
     <header
-      className="nav gap-[clamp(20px,3vw,44px)] py-0 px-[var(--gutter)] z-[100] h-[var(--nav-h)] items-center [transition:background-color_.4s,box-shadow_.4s] flex fixed top-0 left-0 right-0"
+      className={`nav${solid ? " is-solid" : ""} gap-[clamp(20px,3vw,44px)] py-0 px-[var(--gutter)] z-[100] h-[var(--nav-h)] items-center [transition:background-color_.4s,box-shadow_.4s] flex fixed top-0 left-0 right-0`}
       data-nav=""
     >
-      <NavBehavior />
+      <NavBehavior solid={solid} />
       <a
         className="logo [font:400_1.7rem/1_var(--font-display)] tracking-[.02em] text-[color:var(--c-cream)] [transition:color_.4s]"
-        href="#top"
+        href={solid ? "/" : "#top"}
         aria-label="Modern Electronics home"
       >
         MODERN
       </a>
-      <NavLinks />
+      <NavLinks subpage={solid} />
       <div className="nav__tools gap-1.5 items-center ml-auto flex">
         <label className="search items-center mr-2 flex relative">
           <span className="sr overflow-hidden [clip-path:inset(50%)] whitespace-nowrap w-[1px] h-[1px] absolute">
             Search
           </span>
-          <input
-            type="search"
-            placeholder="Search TVs, ACs, appliances…"
-            className="[border:1px_solid_var(--c-line-2)] w-[clamp(150px,15vw,220px)] h-9 text-[length:var(--fs-xs)] [background:0_0] pt-0 pr-8.5 pb-0 pl-3 placeholder:text-[color:var(--c-muted)]"
-          />
+          <NavSearch />
           <W4Icon />
         </label>
         <button

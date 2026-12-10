@@ -4,11 +4,12 @@ import { useEffect } from "react";
 import { gsap, ScrollTrigger } from "@/lib/motion/gsap";
 import { isReducedMotion } from "@/lib/motion/smooth-scroll";
 
-export default function NavBehavior() {
+export default function NavBehavior({ solid = false }: { solid?: boolean }) {
   useEffect(() => {
     const nav = document.querySelector<HTMLElement>("[data-nav]");
     const burger = document.querySelector<HTMLButtonElement>(".nav__burger");
     if (!nav || !burger) return;
+    if (solid) nav.classList.add("is-solid");
 
     const setOpen = (open: boolean) => {
       nav.classList.toggle("is-open", open);
@@ -48,7 +49,7 @@ export default function NavBehavior() {
         end: "max",
         onUpdate(self) {
           const y = self.scroll();
-          nav.classList.toggle("is-solid", y > window.innerHeight * 0.6);
+          nav.classList.toggle("is-solid", solid || y > window.innerHeight * 0.6);
           if (reduced) return;
           const shouldHide = self.direction === 1 && y > 240 && !nav.classList.contains("is-open");
           if (shouldHide !== hidden) {
@@ -70,7 +71,7 @@ export default function NavBehavior() {
       const navLinks = Array.from(document.querySelectorAll<HTMLAnchorElement>(".nav__links a"));
       navLinks.forEach((link) => {
         const href = link.getAttribute("href");
-        const target = href ? document.querySelector(href) : null;
+        const target = href && href.startsWith("#") ? document.querySelector(href) : null;
         if (!target) return;
         ScrollTrigger.create({
           trigger: target,
@@ -92,7 +93,8 @@ export default function NavBehavior() {
       document.removeEventListener("keydown", onKeyDown);
       window.removeEventListener("norda:close-nav", onCloseNav);
       window.removeEventListener("norda:show-nav", onShowNav);
-      nav.classList.remove("is-open", "is-solid");
+      if (!solid) nav.classList.remove("is-solid");
+      nav.classList.remove("is-open");
       burger.setAttribute("aria-expanded", "false");
       burger.setAttribute("aria-label", "Open menu");
     };
