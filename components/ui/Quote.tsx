@@ -1,3 +1,5 @@
+import { assetUrl } from "@/lib/assets";
+
 export type QuoteProps = {
   image: string;
   text: string;
@@ -11,7 +13,7 @@ export default function Quote({ image, text, text2, text22 }: QuoteProps) {
       <div className="quote__top justify-between items-start flex">
         <span className="face overflow-clip rounded-[0] block [background:linear-gradient(160deg,#d6ccbd,#b3a58f)] w-12 h-12">
           <img
-            src={image}
+            src={assetUrl(image)}
             alt=""
             width="192"
             height="192"

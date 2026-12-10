@@ -6,9 +6,11 @@
   "brand": {
     "name": "Modern Electronics",
     "shortName": "MODERN",
-    "email": "hello@modernelectronics.in",
-    "phone": "+91 1883 244 510",
-    "address": "GT Road, Mukerian, Punjab 144211",
+    "phone": "+91 98883 91530",
+    "address": "Kala Manj Rd, near Pattha Colony, Mukerian, Punjab 144211",
+    "hours": "Mon–Sat: 9 AM – 8 PM · Sun: 9 AM – 6 PM",
+    "rating": "5.0 ★ (222 Google reviews)",
+    "mapsUrl": "https://share.google/vrxnb8LECNiDxJVLA",
     "copyright": "© 2026 Modern Electronics, Mukerian, Punjab."
   },
   "nav": [
@@ -168,7 +170,7 @@
   },
   "cta": {
     "headingLines": ["Upgrade smart, buy once,", "run longer"],
-    "body": "Not sure which capacity or model fits your home? Visit our GT Road showroom in Mukerian or send a message for instant expert advice.",
+    "body": "Not sure which capacity or model fits your home? Visit our Kala Manj Rd showroom in Mukerian (near Pattha Colony) or call +91 98883 91530 for wholesale pricing and expert advice.",
     "buttonLabel": "Contact us",
     "buttonHref": "#contact",
     "image": "/cta/cta.jpg",
@@ -188,9 +190,10 @@
       { "label": "Contact us", "href": "#contact" }
     ],
     "social": [
-      { "label": "Instagram", "href": "#contact" },
-      { "label": "WhatsApp", "href": "#contact" },
-      { "label": "Directions", "href": "#contact" }
+      { "label": "Instagram", "href": "https://www.instagram.com/modern_electronics72/" },
+      { "label": "Facebook", "href": "https://www.facebook.com/Modernelectronicsmukerian/" },
+      { "label": "WhatsApp", "href": "https://wa.me/919888391530" },
+      { "label": "Directions", "href": "https://share.google/vrxnb8LECNiDxJVLA" }
     ]
   }
 }
