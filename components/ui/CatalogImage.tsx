@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { assetUrl } from "@/lib/assets";
 
 interface CatalogImageProps {
   src?: string | null;
@@ -22,9 +23,11 @@ export default function CatalogImage({
   const imgRef = useRef<HTMLImageElement | null>(null);
   const [failed, setFailed] = useState(false);
 
+  const resolvedSrc = assetUrl(src);
+
   useEffect(() => {
     setFailed(false);
-  }, [src]);
+  }, [resolvedSrc]);
 
   useEffect(() => {
     const img = imgRef.current;
@@ -33,21 +36,21 @@ export default function CatalogImage({
       if (img.naturalWidth > 0) {
         img.classList.add("is-loaded");
         img.parentElement?.classList.add("has-img");
-      } else if (src) {
+      } else if (resolvedSrc) {
         setFailed(true);
         img.parentElement?.classList.remove("has-img");
       }
     }
-  }, [src]);
+  }, [resolvedSrc]);
 
-  if (!src || failed) {
+  if (!resolvedSrc || failed) {
     return null;
   }
 
   return (
     <img
       ref={imgRef}
-      src={src}
+      src={resolvedSrc}
       alt={alt}
       width={width}
       height={height}

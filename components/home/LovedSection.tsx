@@ -111,7 +111,7 @@ export default function LovedSection() {
               }
             >
               {card.id ? (
-                <Link href={`/products/${card.id}`} className="block w-full h-full">
+                <Link href={`/product?id=${card.id}`} className="block w-full h-full">
                   {inner}
                 </Link>
               ) : (

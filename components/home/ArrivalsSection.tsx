@@ -125,7 +125,7 @@ export default function ArrivalsSection() {
             const primaryImage = item.imageUrls[0] ?? "";
             return (
               <li key={item.id} className="product relative">
-                <Link href={`/products/${item.id}`} className="block">
+                <Link href={`/product?id=${item.id}`} className="block">
                   <figure
                     className="product__media ph overflow-clip [background:radial-gradient(closest-side,#1e231e17,#0000)] relative aspect-[1] bg-[color:var(--c-paper)] mb-3.5 after:p-3 after:inset-0 after:content-[attr(data-label)] after:text-center after:[font:400_var(--fs-xs)/1.3_var(--font-mono)] after:tracking-[.08em] after:uppercase after:text-[color:var(--c-muted)] after:pointer-events-none after:items-center after:[justify-items:center] after:grid after:absolute"
                     data-label={item.name}
@@ -149,7 +149,7 @@ export default function ArrivalsSection() {
                   +
                 </button>
                 <h3 className="[font:400_1.05rem/1.1_var(--font-display)] uppercase tracking-[.02em] mb-1.5">
-                  <Link href={`/products/${item.id}`} className="hover:underline">
+                  <Link href={`/product?id=${item.id}`} className="hover:underline">
                     {item.name}
                   </Link>
                 </h3>

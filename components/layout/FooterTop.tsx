@@ -1,4 +1,5 @@
 import Footer from "@/components/layout/Footer";
+import { assetUrl } from "@/lib/assets";
 
 export default function FooterTop() {
   return (
@@ -8,7 +9,7 @@ export default function FooterTop() {
         data-label="Modern Electronics desk"
       >
         <img
-          src="/why/feature-detail.jpg"
+          src={assetUrl("/why/feature-detail.jpg")}
           alt="Smart home controller and wireless speaker on an oak desk"
           width="1000"
           height="1000"

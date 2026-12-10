@@ -4,3 +4,6 @@ next-env.d.ts
 *.tsbuildinfo
 .check/
 .env.local
+out/
+
+.vercel

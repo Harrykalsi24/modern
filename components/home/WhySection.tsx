@@ -1,6 +1,7 @@
 import Perk, { type PerkProps } from "@/components/ui/Perk";
 import perksContent from "@/content/perks.json";
 import WhyMotion from "@/components/interactions/WhyMotion";
+import { assetUrl } from "@/lib/assets";
 import siteContent from "@/content/site.json";
 
 const perks = perksContent as PerkProps[];
@@ -30,7 +31,7 @@ export default function WhySection() {
           data-label={siteContent.why.images[0].label}
         >
           <img
-            src={siteContent.why.images[0].src}
+            src={assetUrl(siteContent.why.images[0].src)}
             alt={siteContent.why.images[0].alt}
             width="1024"
             height="1280"
@@ -44,7 +45,7 @@ export default function WhySection() {
           data-label={siteContent.why.images[1].label}
         >
           <img
-            src={siteContent.why.images[1].src}
+            src={assetUrl(siteContent.why.images[1].src)}
             alt={siteContent.why.images[1].alt}
             width="1000"
             height="1000"

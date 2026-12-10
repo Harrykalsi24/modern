@@ -1,4 +1,5 @@
 import HeroExperience from "@/components/interactions/HeroExperience";
+import { assetUrl } from "@/lib/assets";
 import siteContent from "@/content/site.json";
 
 export default function TopSection() {
@@ -49,7 +50,7 @@ export default function TopSection() {
                 className={`face overflow-clip rounded-[50%] block [border:2px_solid_var(--c-panel)] [background:linear-gradient(160deg,#6f7a64,#4a5543)] w-9.5 h-9.5${idx > 0 ? " -ml-3" : ""}`}
               >
                 <img
-                  src={avatar}
+                  src={assetUrl(avatar)}
                   alt=""
                   width="192"
                   height="192"
@@ -83,7 +84,7 @@ export default function TopSection() {
               data-label={item.name}
             >
               <img
-                src={item.image}
+                src={assetUrl(item.image)}
                 alt={item.alt}
                 width="1000"
                 height="1000"
@@ -122,7 +123,7 @@ export default function TopSection() {
               data-label={item.label}
             >
               <img
-                src={item.image}
+                src={assetUrl(item.image)}
                 alt=""
                 width="1000"
                 height="1000"

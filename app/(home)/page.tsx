@@ -6,8 +6,6 @@ import PageRuntime from "@/components/interactions/PageRuntime";
 import { CatalogProvider } from "@/components/providers/CatalogProvider";
 import { fetchCatalogData } from "@/lib/supabase/catalog";
 
-export const dynamic = "force-dynamic";
-
 export default async function Home() {
   const { products, categories, error } = await fetchCatalogData();
 

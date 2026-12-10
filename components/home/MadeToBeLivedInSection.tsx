@@ -1,4 +1,5 @@
 import ImmersePin from "@/components/interactions/ImmersePin";
+import { assetUrl } from "@/lib/assets";
 import siteContent from "@/content/site.json";
 
 export default function MadeToBeLivedInSection() {
@@ -16,7 +17,7 @@ export default function MadeToBeLivedInSection() {
           data-label="Modern smart home"
         >
           <img
-            src={siteContent.immerse.image}
+            src={assetUrl(siteContent.immerse.image)}
             alt={siteContent.immerse.alt}
             width="1536"
             height="1024"

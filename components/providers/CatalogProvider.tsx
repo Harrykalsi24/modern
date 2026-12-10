@@ -74,6 +74,7 @@ export function CatalogProvider({
   }, []);
 
   useEffect(() => {
+    void refreshCatalog();
     const onFocus = () => {
       void refreshCatalog();
     };

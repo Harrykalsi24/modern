@@ -1,4 +1,5 @@
 import CtaMotion from "@/components/interactions/CtaMotion";
+import { assetUrl } from "@/lib/assets";
 import siteContent from "@/content/site.json";
 
 export default function CtaSection() {
@@ -13,7 +14,7 @@ export default function CtaSection() {
         data-label={siteContent.cta.label}
       >
         <img
-          src={siteContent.cta.image}
+          src={assetUrl(siteContent.cta.image)}
           alt={siteContent.cta.alt}
           width="1536"
           height="1024"
