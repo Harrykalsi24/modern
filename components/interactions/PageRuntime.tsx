@@ -96,7 +96,11 @@ export default function PageRuntime() {
 
     let active = true;
     document.fonts?.ready.then(() => {
-      if (active) ScrollTrigger.refresh();
+      if (!active) return;
+      ScrollTrigger.refresh();
+      if (window.location.hash && document.querySelector(window.location.hash)) {
+        scrollToTarget(window.location.hash, true);
+      }
     });
 
     const onLoad = () => {

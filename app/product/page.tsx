@@ -97,7 +97,7 @@ export default function ProductPage() {
       <Suspense fallback={<ProductSkeleton />}>
         <ProductPageInner />
       </Suspense>
-      <ContactSection />
+      <ContactSection subpage />
     </>
   );
 }

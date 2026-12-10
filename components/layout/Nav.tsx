@@ -1,3 +1,4 @@
+import Link from "next/link";
 import NavLinks from "@/components/layout/NavLinks";
 import W4Icon from "@/components/icons/W4Icon";
 import W5Icon from "@/components/icons/W5Icon";
@@ -12,13 +13,23 @@ export default function Nav({ solid = false }: { solid?: boolean }) {
       data-nav=""
     >
       <NavBehavior solid={solid} />
-      <a
-        className="logo [font:400_1.7rem/1_var(--font-display)] tracking-[.02em] text-[color:var(--c-cream)] [transition:color_.4s]"
-        href={solid ? "/" : "#top"}
-        aria-label="Modern Electronics home"
-      >
-        MODERN
-      </a>
+      {solid ? (
+        <Link
+          className="logo [font:400_1.7rem/1_var(--font-display)] tracking-[.02em] text-[color:var(--c-cream)] [transition:color_.4s]"
+          href="/"
+          aria-label="Modern Electronics home"
+        >
+          MODERN
+        </Link>
+      ) : (
+        <a
+          className="logo [font:400_1.7rem/1_var(--font-display)] tracking-[.02em] text-[color:var(--c-cream)] [transition:color_.4s]"
+          href="#top"
+          aria-label="Modern Electronics home"
+        >
+          MODERN
+        </a>
+      )}
       <NavLinks subpage={solid} />
       <div className="nav__tools gap-1.5 items-center ml-auto flex">
         <label className="search items-center mr-2 flex relative">

@@ -2,7 +2,7 @@ import Footer from "@/components/layout/Footer";
 import { assetUrl } from "@/lib/assets";
 import siteContent from "@/content/site.json";
 
-export default function FooterTop() {
+export default function FooterTop({ subpage = false }: { subpage?: boolean }) {
   const { brand } = siteContent;
   const telHref = `tel:${brand.phone.replace(/[^+\d]/g, "")}`;
 
@@ -41,7 +41,7 @@ export default function FooterTop() {
           {brand.hours}
         </p>
       </div>
-      <Footer />
+      <Footer subpage={subpage} />
     </div>
   );
 }
