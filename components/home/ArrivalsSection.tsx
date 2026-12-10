@@ -64,6 +64,18 @@ export default function ArrivalsSection() {
         </button>
       </div>
 
+      <div className="arrivals__mobile-search mb-5">
+        <input
+          type="search"
+          maxLength={100}
+          value={searchQuery}
+          onChange={(e) => catalog?.setSearchQuery(e.target.value)}
+          placeholder="Search products, brands, categories…"
+          aria-label="Search products"
+          className="[border:1px_solid_var(--c-line-2)] w-full h-10 text-[16px] [background:var(--c-paper)] px-3.5 placeholder:text-[color:var(--c-muted)]"
+        />
+      </div>
+
       {(isFiltered || loading) && (
         <div className="flex flex-wrap items-center justify-between gap-3 mb-6 [font:400_var(--fs-xs)/1.3_var(--font-mono)] uppercase tracking-[.06em] text-[color:var(--c-muted)]">
           <div className="flex flex-wrap items-center gap-3">
@@ -96,7 +108,7 @@ export default function ArrivalsSection() {
           </p>
           <button
             type="button"
-            onClick={() => void catalog?.refreshCatalog()}
+            onClick={() => void catalog?.refreshCatalog({ force: true })}
             className="btn btn--sm gap-3.5 h-10 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.08em] items-center pt-0 pr-4.5 pb-0 pl-4.5 inline-flex [background:var(--c-panel)] text-[color:var(--c-cream)]"
           >
             Retry

@@ -39,9 +39,14 @@ export default function HeroExperience() {
     titleLines.forEach((line, idx) => {
       const text = originalTexts[idx];
       line.setAttribute("aria-label", text);
-      line.innerHTML = [...text]
-        .map((ch) => `<span class="ch" aria-hidden="true">${ch}</span>`)
-        .join("");
+      line.textContent = "";
+      for (const ch of text) {
+        const span = document.createElement("span");
+        span.className = "ch";
+        span.setAttribute("aria-hidden", "true");
+        span.textContent = ch;
+        line.append(span);
+      }
     });
 
     return () => {

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import CatalogImage from "@/components/ui/CatalogImage";
 import {
@@ -13,14 +13,20 @@ interface ProductPresetProps {
   product: CatalogProduct | null;
   related: CatalogProduct[];
   error: string | null;
+  onRetry?: () => void;
 }
 
 export default function ProductPreset({
   product,
   related,
   error,
+  onRetry,
 }: ProductPresetProps) {
   const [selectedImageIdx, setSelectedImageIdx] = useState(0);
+
+  useEffect(() => {
+    setSelectedImageIdx(0);
+  }, [product?.id]);
 
   if (error) {
     return (
@@ -35,13 +41,25 @@ export default function ProductPreset({
           <p className="[font:400_var(--fs-sm)/1.5_var(--font-body)] text-[color:var(--c-muted)] mb-6">
             {error}
           </p>
-          <Link
-            href="/#arrivals"
-            className="btn btn--sm gap-3.5 h-10 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.08em] items-center pt-0 pr-4.5 pb-0 pl-4.5 inline-flex [background:var(--c-panel)] text-[color:var(--c-cream)]"
-            data-magnetic=""
-          >
-            Back to catalog
-          </Link>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            {onRetry && (
+              <button
+                type="button"
+                onClick={onRetry}
+                className="btn btn--sm gap-3.5 h-10 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.08em] items-center pt-0 pr-4.5 pb-0 pl-4.5 inline-flex [background:var(--c-panel)] text-[color:var(--c-cream)]"
+                data-magnetic=""
+              >
+                Retry
+              </button>
+            )}
+            <Link
+              href="/#arrivals"
+              className="btn btn--sm gap-3.5 h-10 [font:500_var(--fs-xs)/1_var(--font-mono)] uppercase tracking-[.08em] items-center pt-0 pr-4.5 pb-0 pl-4.5 [border:1px_solid_var(--c-line-2)] inline-flex"
+              data-magnetic=""
+            >
+              Back to catalog
+            </Link>
+          </div>
         </div>
       </main>
     );

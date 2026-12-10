@@ -45,6 +45,7 @@ export default function NavSearch() {
   return (
     <input
       type="search"
+      maxLength={100}
       value={localQuery}
       onChange={handleChange}
       onKeyDown={handleKeyDown}

@@ -55,6 +55,7 @@ export default function CatalogImage({
       width={width}
       height={height}
       loading={loading}
+      decoding="async"
       data-ph=""
       className={className}
       onLoad={(e) => {

@@ -3,6 +3,7 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import {
   fetchCatalogData,
+  getCachedCatalogSnapshot,
   type CatalogCategory,
   type CatalogProduct,
 } from "@/lib/supabase/catalog";
@@ -19,7 +20,7 @@ interface CatalogContextValue {
   setShowAll: React.Dispatch<React.SetStateAction<boolean>>;
   loading: boolean;
   error: string | null;
-  refreshCatalog: () => Promise<void>;
+  refreshCatalog: (options?: { force?: boolean }) => Promise<void>;
   clearFilters: () => void;
 }
 
@@ -43,28 +44,43 @@ export function CatalogProvider({
   const [error, setError] = useState<string | null>(initialError);
   const [loading, setLoading] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
-  const [searchQuery, setSearchQuery] = useState("");
+  const [searchQuery, setSearchQueryState] = useState("");
   const [showAll, setShowAll] = useState(false);
 
-  useEffect(() => {
-    setProducts(initialProducts);
-    setCategories(initialCategories);
-    setError(initialError);
-  }, [initialProducts, initialCategories, initialError]);
+  const setSearchQuery = useCallback((query: string) => {
+    setSearchQueryState(query.slice(0, 100));
+  }, []);
 
   useEffect(() => {
     const params = new URLSearchParams(window.location.search);
     const cat = params.get("category");
     const q = params.get("q");
-    if (cat) setSelectedCategory(cat);
+    if (cat) setSelectedCategory(cat.slice(0, 100));
     if (q) setSearchQuery(q);
-  }, []);
+  }, [setSearchQuery]);
 
-  const refreshCatalog = useCallback(async () => {
-    setLoading(true);
+  const refreshCatalog = useCallback(async (options?: { force?: boolean }) => {
+    const force = options?.force ?? false;
+    const cached = getCachedCatalogSnapshot();
+
+    if (cached && cached.products.length > 0) {
+      setProducts(cached.products);
+      setCategories(cached.categories);
+      setError(null);
+      if (!force && cached.isFresh) {
+        return;
+      }
+    }
+
+    if (!cached || force) {
+      setLoading(true);
+    }
+
     const data = await fetchCatalogData();
     if (data.error) {
-      setError(data.error);
+      if (!cached || cached.products.length === 0) {
+        setError(data.error);
+      }
     } else {
       setProducts(data.products);
       setCategories(data.categories);
@@ -101,7 +117,7 @@ export function CatalogProvider({
   const clearFilters = useCallback(() => {
     setSelectedCategory(null);
     setSearchQuery("");
-  }, []);
+  }, [setSearchQuery]);
 
   const value = useMemo<CatalogContextValue>(
     () => ({
@@ -125,6 +141,7 @@ export function CatalogProvider({
       filteredProducts,
       selectedCategory,
       searchQuery,
+      setSearchQuery,
       showAll,
       loading,
       error,

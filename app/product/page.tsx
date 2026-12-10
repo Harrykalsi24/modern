@@ -1,6 +1,6 @@
 "use client";
 
-import { Suspense, useEffect, useState } from "react";
+import { Suspense, useCallback, useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Nav from "@/components/layout/Nav";
 import ContactSection from "@/components/home/ContactSection";
@@ -9,7 +9,12 @@ import PageRuntime from "@/components/interactions/PageRuntime";
 import ArrivalsAndCart from "@/components/interactions/ArrivalsAndCart";
 import ProductDetailMotion from "@/components/interactions/ProductDetailMotion";
 import ProductPreset from "@/components/products/ProductPreset";
-import { fetchProductById, type ProductDetailData } from "@/lib/supabase/catalog";
+import ProductSkeleton from "@/components/products/ProductSkeleton";
+import {
+  fetchProductById,
+  getCachedProductSnapshot,
+  type ProductDetailData,
+} from "@/lib/supabase/catalog";
 
 function ProductPageInner() {
   const searchParams = useSearchParams();
@@ -21,44 +26,66 @@ function ProductPageInner() {
     loading: true,
   });
 
+  const loadProduct = useCallback(
+    async (force = false) => {
+      const cached = !force ? getCachedProductSnapshot(id) : null;
+      if (cached) {
+        setState({ ...cached.data, loading: false });
+        if (cached.isFresh) return;
+      } else {
+        setState((prev) => ({ ...prev, loading: true, error: null }));
+      }
+
+      const fresh = await fetchProductById(id);
+      if (fresh.error && cached) {
+        return;
+      }
+      setState({ ...fresh, loading: false });
+    },
+    [id],
+  );
+
   useEffect(() => {
+    window.scrollTo({ top: 0, behavior: "auto" });
     let active = true;
-    setState((prev) => ({ ...prev, loading: true }));
-    fetchProductById(id).then((res) => {
+
+    const run = async () => {
+      const cached = getCachedProductSnapshot(id);
+      if (cached) {
+        if (active) setState({ ...cached.data, loading: false });
+        if (cached.isFresh) return;
+      } else if (active) {
+        setState((prev) => ({ ...prev, loading: true, error: null }));
+      }
+
+      const fresh = await fetchProductById(id);
       if (!active) return;
-      setState({ ...res, loading: false });
-    });
+      if (fresh.error && cached) return;
+      setState({ ...fresh, loading: false });
+    };
+
+    void run();
     return () => {
       active = false;
     };
   }, [id]);
 
   if (state.loading) {
-    return (
-      <main
-        id="main"
-        className="max-w-[var(--max)] [margin-inline:auto] pt-[calc(var(--nav-h)_+_48px)] pb-20 px-[var(--gutter)]"
-      >
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-[clamp(24px,4vw,56px)]">
-          <div className="aspect-[1] w-full bg-[color:var(--c-paper)] animate-pulse" />
-          <div className="space-y-4 pt-4">
-            <div className="h-4 w-32 bg-[color:var(--c-paper)] animate-pulse" />
-            <div className="h-12 w-3/4 bg-[color:var(--c-paper)] animate-pulse" />
-            <div className="h-8 w-28 bg-[color:var(--c-paper)] animate-pulse" />
-            <div className="h-11 w-44 bg-[color:var(--c-paper)] animate-pulse" />
-          </div>
-        </div>
-      </main>
-    );
+    return <ProductSkeleton />;
   }
 
   return (
-    <>
+    <div key={id}>
       <PageRuntime />
       <ArrivalsAndCart />
       <ProductDetailMotion />
-      <ProductPreset product={state.product} related={state.related} error={state.error} />
-    </>
+      <ProductPreset
+        product={state.product}
+        related={state.related}
+        error={state.error}
+        onRetry={() => void loadProduct(true)}
+      />
+    </div>
   );
 }
 
@@ -67,16 +94,7 @@ export default function ProductPage() {
     <>
       <DocumentClasses />
       <Nav solid />
-      <Suspense
-        fallback={
-          <main
-            id="main"
-            className="max-w-[var(--max)] [margin-inline:auto] pt-[calc(var(--nav-h)_+_48px)] pb-20 px-[var(--gutter)]"
-          >
-            <div className="aspect-[1] max-w-md bg-[color:var(--c-paper)] animate-pulse" />
-          </main>
-        }
-      >
+      <Suspense fallback={<ProductSkeleton />}>
         <ProductPageInner />
       </Suspense>
       <ContactSection />
